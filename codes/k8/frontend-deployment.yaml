@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: successtech/nimc-frontend:latest
+        image: ministerpikin/day4_classwork
         ports:
         - containerPort: 80
         readinessProbe:

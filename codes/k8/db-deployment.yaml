@@ -23,7 +23,7 @@ spec:
         - name: POSTGRES_USER
           value: "nimc_user"
         - name: POSTGRES_PASSWORD
-          value: "nimc_password"
+          value: "nimc_securepassword"
         volumeMounts:
         - name: postgres-storage
           mountPath: /var/lib/postgresql/data
